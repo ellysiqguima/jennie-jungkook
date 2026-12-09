@@ -1,5 +1,6 @@
 
 import '../styles/jennie.css';
+import { publicAsset } from '../utils/publicAsset';
 
 function Jennie() {
   const albums = [
@@ -7,25 +8,25 @@ function Jennie() {
       title: 'HER',
       year: '2022',
       type: 'DEBUT SOLO ALBUM',
-      image: '/images/jennie/her.jpg',
+      image: publicAsset('images/jennie/her.jpg'),
     },
     {
       title: 'RUBY',
       year: '2024',
       type: 'STUDIO ALBUM',
-      image: '/images/jennie/ruby.jpg',
+      image: publicAsset('images/jennie/ruby.jpg'),
     },
     {
       title: 'RUBY (THE COMPLETE COLLECTION)',
       year: '2025',
       type: 'COMPLETE COLLECTION',
-      image: '/images/jennie/ruby-complete.jpg',
+      image: publicAsset('images/jennie/ruby-complete.jpg'),
     },
     {
       title: 'FALLEN ANGEL',
       year: '2026',
       type: 'SPECIAL EP',
-      image: '/images/jennie/fallen-angel.jpg',
+      image: publicAsset('images/jennie/fallen-angel.jpg'),
     },
   ];
 
@@ -43,7 +44,7 @@ function Jennie() {
       <div className="jennie-hero">
 
         <img
-          src="/images/jennie/jennie-main.jpg"
+          src={publicAsset('images/jennie/jennie-main.jpg')}
           alt="Kwon Jennie Seo-yun editorial portrait"
           loading="lazy"
         />
@@ -184,7 +185,7 @@ function Jennie() {
 
         <div className="velvet5-image">
           <img
-            src="/images/jennie/velvet5.jpg"
+            src={publicAsset('images/jennie/velvet5.jpg')}
             alt="VELVET5 group editorial"
             loading="lazy"
           />
@@ -230,19 +231,19 @@ function Jennie() {
 
         <div className="jennie-photo-grid">
           <img
-            src="/images/jennie/photo-01.jpg"
+            src={publicAsset('images/jennie/photo-01.jpg')}
             alt="Jennie editorial portrait one"
             loading="lazy"
           />
 
           <img
-            src="/images/jennie/photo-02.jpg"
+            src={publicAsset('images/jennie/photo-02.jpg')}
             alt="Jennie editorial portrait two"
             loading="lazy"
           />
 
           <img
-            src="/images/jennie/photo-03.jpg"
+            src={publicAsset('images/jennie/photo-03.jpg')}
             alt="Jennie editorial portrait three"
             loading="lazy"
           />

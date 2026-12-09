@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import '../styles/merch.css';
+import { publicAsset } from '../utils/publicAsset';
 
 const products = [
   {
@@ -9,7 +10,7 @@ const products = [
     collection: 'JENNIE',
     category: 'APPAREL',
     price: '€ 75.00',
-    image: '/images/merch/jennie/ruby-hoodie.jpg',
+    image: publicAsset('images/merch/jennie/ruby-hoodie.jpg'),
     description: 'A signature hoodie inspired by Jennie’s Ruby era, with an exclusive embroidered detail.',
   },
   {
@@ -18,7 +19,7 @@ const products = [
     collection: 'JENNIE',
     category: 'COLLECTIBLES',
     price: '€ 38.00',
-    image: '/images/merch/jennie/ruby-photobook.jpg',
+    image: publicAsset('images/merch/jennie/ruby-photobook.jpg'),
     description: 'An editorial photobook featuring exclusive photographs and behind-the-scenes moments.',
   },
   {
@@ -27,7 +28,7 @@ const products = [
     collection: 'JENNIE',
     category: 'ACCESSORIES',
     price: '€ 42.00',
-    image: '/images/merch/jennie/ruby-bag.jpg',
+    image: publicAsset('images/merch/jennie/ruby-bag.jpg'),
     description: 'A minimal ruby-red accessory with a special Jennie signature detail.',
   },
   {
@@ -36,7 +37,7 @@ const products = [
     collection: 'JUNGKOOK',
     category: 'APPAREL',
     price: '€ 78.00',
-    image: '/images/merch/jungkook/golden-hoodie.jpg',
+    image: publicAsset('images/merch/jungkook/golden-hoodie.jpg'),
     description: 'A relaxed black zip-up hoodie inspired by Jungkook’s Golden era.',
   },
   {
@@ -45,7 +46,7 @@ const products = [
     collection: 'JUNGKOOK',
     category: 'COLLECTIBLES',
     price: '€ 38.00',
-    image: '/images/merch/jungkook/golden-photobook.jpg',
+    image: publicAsset('images/merch/jungkook/golden-photobook.jpg'),
     description: 'A special photo collection documenting the Golden chapter.',
   },
   {
@@ -54,7 +55,7 @@ const products = [
     collection: 'JUNGKOOK',
     category: 'ACCESSORIES',
     price: '€ 35.00',
-    image: '/images/merch/jungkook/silver-necklace.jpg',
+    image: publicAsset('images/merch/jungkook/silver-necklace.jpg'),
     description: 'A subtle silver-tone necklace from the Jungkook artist collection.',
   },
   {
@@ -63,7 +64,7 @@ const products = [
     collection: 'DUO',
     category: 'APPAREL',
     price: '€ 82.00',
-    image: '/images/merch/duo/jj-sweatshirt.jpg',
+    image: publicAsset('images/merch/duo/jj-sweatshirt.jpg'),
     description: 'A limited duo sweatshirt featuring the exclusive J&J signature.',
   },
   {
@@ -72,7 +73,7 @@ const products = [
     collection: 'DUO',
     category: 'COLLECTIBLES',
     price: '€ 45.00',
-    image: '/images/merch/duo/our-story-photobook.jpg',
+    image: publicAsset('images/merch/duo/our-story-photobook.jpg'),
     description: 'A special editorial book celebrating the story and shared moments of Jennie and Jungkook.',
   },
   {
@@ -81,7 +82,7 @@ const products = [
     collection: 'DUO',
     category: 'ACCESSORIES',
     price: '€ 22.00',
-    image: '/images/merch/duo/jj-keyrings.jpg',
+    image: publicAsset('images/merch/duo/jj-keyrings.jpg'),
     description: 'A matching set of two collectible keyrings from the duo collection.',
   },
 ];
@@ -186,7 +187,7 @@ function Merch() {
       <div className="merch-feature">
         <div className="merch-feature-image">
           <img
-            src="/images/merch/duo/duo-campaign.jpg"
+            src={publicAsset('images/merch/duo/duo-campaign.jpg')}
             alt="Jennie and Jungkook duo collection campaign"
             loading="lazy"
           />

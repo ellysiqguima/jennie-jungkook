@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import '../styles/news.css';
+import { publicAsset } from '../utils/publicAsset';
 
 const articles = [
   {
@@ -8,7 +9,7 @@ const articles = [
     category: 'SPOTTED TOGETHER',
     date: 'EXCLUSIVE — J&J NEWS',
     title: 'Jennie and Jungkook spark conversation after being spotted together.',
-    image: '/images/news/paparazzi.jpg',
+    image: publicAsset('images/news/paparazzi.jpg'),
     imageAlt: 'Jennie and Jungkook photographed together by paparazzi',
     featured: true,
     paragraphs: [
@@ -22,7 +23,7 @@ const articles = [
     category: 'FASHION & CAMPAIGNS',
     date: 'GLOBAL CAMPAIGN',
     title: 'Jennie and Jungkook join forces for a Calvin Klein campaign.',
-    image: '/images/news/calvin-klein.jpg',
+    image: publicAsset('images/news/calvin-klein.jpg'),
     imageAlt: 'Jennie and Jungkook in a Calvin Klein fashion campaign',
     featured: false,
     paragraphs: [
@@ -36,7 +37,7 @@ const articles = [
     category: 'MUSIC & TOUR',
     date: 'TOUR CONCLUSION',
     title: 'The Ruby Experience concludes, leaving a lasting impression on K-pop.',
-    image: '/images/news/ruby-experience.jpg',
+    image: publicAsset('images/news/ruby-experience.jpg'),
     imageAlt: 'Jennie performing on stage during The Ruby Experience',
     featured: false,
     paragraphs: [
@@ -50,7 +51,7 @@ const articles = [
     category: 'MUSIC & TOUR',
     date: 'WORLD TOUR',
     title: 'Jungkook takes his solo music to stages around the world.',
-    image: '/images/news/jungkook-tour.jpg',
+    image: publicAsset('images/news/jungkook-tour.jpg'),
     imageAlt: 'Jungkook performing during his solo world tour',
     featured: false,
     paragraphs: [

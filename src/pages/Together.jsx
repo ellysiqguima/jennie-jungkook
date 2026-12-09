@@ -1,5 +1,6 @@
 
 import '../styles/together.css';
+import { publicAsset } from '../utils/publicAsset';
 
 function Together() {
   const moments = [
@@ -45,7 +46,7 @@ function Together() {
 
         <div className="together-main-image">
           <img
-            src="/images/couple/together-main.jpg"
+            src={publicAsset('images/couple/together-main.jpg')}
             alt="Jennie and Jungkook together"
             loading="lazy"
           />
@@ -86,7 +87,7 @@ function Together() {
       <div className="together-gallery">
         <div className="together-gallery-item">
           <img
-            src="/images/couple/couple-01.jpg"
+            src={publicAsset('images/couple/couple-01.jpg')}
             alt="Jennie and Jungkook moment one"
             loading="lazy"
           />
@@ -94,7 +95,7 @@ function Together() {
 
         <div className="together-gallery-item">
           <img
-            src="/images/couple/couple-02.jpg"
+            src={publicAsset('images/couple/couple-02.jpg')}
             alt="Jennie and Jungkook moment two"
             loading="lazy"
           />
@@ -102,7 +103,7 @@ function Together() {
 
         <div className="together-gallery-item">
           <img
-            src="/images/couple/couple-03.jpg"
+            src={publicAsset('images/couple/couple-03.jpg')}
             alt="Jennie and Jungkook moment three"
             loading="lazy"
           />

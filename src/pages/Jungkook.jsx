@@ -1,5 +1,6 @@
 
 import '../styles/jungkook.css';
+import { publicAsset } from '../utils/publicAsset';
 
 function Jungkook() {
   const albums = [
@@ -7,19 +8,19 @@ function Jungkook() {
       title: 'GOLDEN',
       year: '2023',
       type: 'STUDIO ALBUM',
-      image: '/images/jungkook/golden.jpg',
+      image: publicAsset('images/jungkook/golden.jpg'),
     },
     {
       title: 'TIMELESS',
       year: '2024',
       type: 'SPECIAL EDITION',
-      image: '/images/jungkook/solo-era.jpg',
+      image: publicAsset('images/jungkook/solo-era.jpg'),
     },
     {
       title: 'I AM STILL',
       year: '2026',
       type: 'LATEST PROJECT',
-      image: '/images/jungkook/next-chapter.jpg',
+      image: publicAsset('images/jungkook/next-chapter.jpg'),
     },
   ];
 
@@ -35,7 +36,7 @@ function Jungkook() {
       <div className="jungkook-hero">
 
         <img
-          src="/images/jungkook/jungkook-main.jpg"
+          src={publicAsset('images/jungkook/jungkook-main.jpg')}
           alt="Jungkook editorial portrait"
           loading="lazy"
         />
@@ -103,7 +104,7 @@ function Jungkook() {
 
         <div className="bts-image">
           <img
-            src="/images/jungkook/bts.jpg"
+            src={publicAsset('images/jungkook/bts.jpg')}
             alt="BTS group editorial photograph"
             loading="lazy"
           />
@@ -190,9 +191,9 @@ function Jungkook() {
         </div>
 
         <div className="jungkook-photo-grid">
-          <img src="/images/jungkook/photo-01.jpg" alt="Jungkook portrait one" loading="lazy"/>
-          <img src="/images/jungkook/photo-02.jpg" alt="Jungkook portrait two" loading="lazy"/>
-          <img src="/images/jungkook/photo-03.jpg" alt="Jungkook portrait three" loading="lazy"/>
+          <img src={publicAsset('images/jungkook/photo-01.jpg')} alt="Jungkook portrait one" loading="lazy"/>
+          <img src={publicAsset('images/jungkook/photo-02.jpg')} alt="Jungkook portrait two" loading="lazy"/>
+          <img src={publicAsset('images/jungkook/photo-03.jpg')} alt="Jungkook portrait three" loading="lazy"/>
         </div>
 
       </div>

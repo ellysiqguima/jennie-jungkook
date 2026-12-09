@@ -1,53 +1,54 @@
 
 import { useState } from 'react';
 import '../styles/gallery.css';
+import { publicAsset } from '../utils/publicAsset';
 
 function Gallery() {
   const photos = [
     {
-      image: '/images/gallery/gallery-01.jpg',
+      image: publicAsset('images/gallery/gallery-01.jpg'),
       category: 'TOGETHER',
       caption: 'A moment in time',
       size: 'large',
     },
     {
-      image: '/images/gallery/gallery-02.jpg',
+      image: publicAsset('images/gallery/gallery-02.jpg'),
       category: 'JENNIE',
       caption: 'The ruby muse',
       size: 'normal',
     },
     {
-      image: '/images/gallery/gallery-03.jpg',
+      image: publicAsset('images/gallery/gallery-03.jpg'),
       category: 'JUNGKOOK',
       caption: 'Golden hours',
       size: 'normal',
     },
     {
-      image: '/images/gallery/gallery-04.jpg',
+      image: publicAsset('images/gallery/gallery-04.jpg'),
       category: 'TOGETHER',
       caption: 'Somewhere between moments',
       size: 'normal',
     },
     {
-      image: '/images/gallery/gallery-05.jpg',
+      image: publicAsset('images/gallery/gallery-05.jpg'),
       category: 'JENNIE',
       caption: 'A different perspective',
       size: 'normal',
     },
     {
-      image: '/images/gallery/gallery-06.jpg',
+      image: publicAsset('images/gallery/gallery-06.jpg'),
       category: 'JUNGKOOK',
       caption: 'Beyond the spotlight',
       size: 'large',
     },
     {
-      image: '/images/gallery/gallery-07.jpg',
+      image: publicAsset('images/gallery/gallery-07.jpg'),
       category: 'TOGETHER',
       caption: 'The little things',
       size: 'normal',
     },
     {
-      image: '/images/gallery/gallery-08.jpg',
+      image: publicAsset('images/gallery/gallery-08.jpg'),
       category: 'TOGETHER',
       caption: 'Our favorite chapter',
       size: 'normal',

@@ -1,5 +1,6 @@
 
 import '../styles/hero.css';
+import { publicAsset } from '../utils/publicAsset';
 
 function Hero() {
   return (
@@ -7,7 +8,7 @@ function Hero() {
 
       <div className="hero-image">
         <img
-          src="public/images/couple/hero.jpg"
+          src={publicAsset('images/couple/hero.jpg')}
           alt="Jennie and Jungkook editorial portrait"
         />
       </div>
