@@ -1,0 +1,465 @@
+
+.jungkook-section {
+  background: #171719;
+  color: #eeeae6;
+  overflow: hidden;
+}
+
+.jungkook-hero {
+  position: relative;
+  min-height: 780px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 10%;
+  overflow: hidden;
+  background: #171719;
+}
+
+.jungkook-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.65;
+}
+
+.jungkook-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(17, 17, 19, 0.96),
+    rgba(17, 17, 19, 0.65) 45%,
+    rgba(17, 17, 19, 0.1)
+  );
+}
+
+.jungkook-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.jungkook-hero-content > span,
+.artist-eyebrow {
+  color: #aaa9ad;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.jungkook-hero-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(85px, 13vw, 165px);
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -4px;
+  margin: 35px 0;
+}
+
+.jungkook-hero-content h2 span {
+  color: #aaa9ad;
+}
+
+.jungkook-hero-content > p {
+  color: #c5c3c6;
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-bottom: 35px;
+}
+
+.jungkook-hero-content > a {
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #aaa9ad;
+  color: #eeeae6;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.jungkook-vertical-text {
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  writing-mode: vertical-rl;
+  color: #b7b4b8;
+  font-size: 9px;
+  letter-spacing: 4px;
+  z-index: 2;
+}
+
+.jungkook-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12%;
+  padding: 130px 12%;
+  background: #eeeae6;
+  color: #171719;
+}
+
+.jungkook-intro-heading h3 {
+  font-family: var(--font-display);
+  font-size: clamp(65px, 8vw, 105px);
+  font-weight: 400;
+  line-height: 0.9;
+  margin-top: 30px;
+}
+
+.jungkook-bio {
+  align-self: center;
+}
+
+.jungkook-bio p {
+  color: #777579;
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 22px;
+}
+
+.artist-link {
+  display: inline-block;
+  color: #444348;
+  font-size: 10px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #777579;
+  padding-bottom: 9px;
+  margin-top: 10px;
+}
+
+.jungkook-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #39393c;
+  border-bottom: 1px solid #39393c;
+  padding: 45px 10%;
+  background: #1d1d20;
+}
+
+.jungkook-highlight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.jungkook-highlight span {
+  font-family: var(--font-display);
+  font-size: 35px;
+  color: #929196;
+}
+
+.jungkook-highlight p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #d3d0d2;
+}
+
+.jungkook-music {
+  padding: 120px 8%;
+}
+
+.artist-section-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.artist-section-heading h3 {
+  font-family: var(--font-display);
+  font-size: clamp(45px, 6vw, 75px);
+  font-weight: 400;
+  margin: 20px 0 10px;
+}
+
+.artist-section-heading > p {
+  color: #a4a1a5;
+  font-size: 12px;
+}
+
+.jungkook-albums {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.jungkook-album-cover {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #303034;
+}
+
+.jungkook-album-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.jungkook-album:hover .jungkook-album-cover img {
+  transform: scale(1.05);
+}
+
+.jungkook-album-cover > span {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 5px #171719;
+}
+
+.jungkook-album-info {
+  padding: 20px 0;
+}
+
+.jungkook-album-info > span {
+  color: #929196;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.jungkook-album-info h4 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 400;
+  margin-top: 7px;
+}
+
+.jungkook-gallery {
+  padding: 90px 8% 120px;
+  background: #eeeae6;
+  color: #171719;
+}
+
+.jungkook-gallery .artist-eyebrow {
+  color: #777579;
+}
+
+.jungkook-photo-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.jungkook-photo-grid img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.jungkook-photo-grid img:hover {
+  transform: translateY(-8px);
+}
+
+.jungkook-merch-link {
+  text-align: center;
+  padding: 110px 20px;
+  background: #242428;
+}
+
+.jungkook-merch-link > span {
+  color: #aaa9ad;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.jungkook-merch-link h3 {
+  font-family: var(--font-display);
+  font-size: clamp(35px, 6vw, 70px);
+  font-weight: 400;
+  margin: 25px 0;
+}
+
+.jungkook-merch-link a {
+  display: inline-block;
+  color: #eeeae6;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #aaa9ad;
+}
+
+@media (max-width: 800px) {
+  .jungkook-hero {
+    min-height: 700px;
+    height: 90svh;
+    padding: 100px 7%;
+  }
+
+  .jungkook-hero-content h2 {
+    font-size: clamp(75px, 15vw, 115px);
+  }
+
+  .jungkook-vertical-text {
+    right: 3%;
+  }
+
+  .jungkook-intro {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 90px 8%;
+  }
+
+  .jungkook-highlights {
+    padding: 35px 5%;
+  }
+
+  .jungkook-highlight {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .jungkook-highlight p {
+    font-size: 8px;
+  }
+
+  .jungkook-albums {
+    gap: 15px;
+  }
+
+  .jungkook-album-info h4 {
+    font-size: 25px;
+  }
+
+  .jungkook-photo-grid {
+    gap: 12px;
+  }
+
+  .jungkook-photo-grid img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 520px) {
+  .jungkook-hero-content h2 {
+    font-size: 70px;
+  }
+
+  .jungkook-albums {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+  }
+
+  .jungkook-photo-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .jungkook-photo-grid img {
+    height: 250px;
+  }
+
+  .jungkook-photo-grid img:last-child {
+    grid-column: span 2;
+    height: 320px;
+  }
+
+  .jungkook-music {
+    padding: 90px 7%;
+  }
+}
+
+
+/* BTS — THE GROUP */
+
+.jungkook-bts {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  min-height: 480px;
+  background: #eae4de;
+  color: #171315;
+}
+
+.bts-image {
+  min-height: 420px;
+  overflow: hidden;
+  background: #d7d0ca;
+}
+
+.bts-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.bts-image:hover img {
+  transform: scale(1.03);
+}
+
+.bts-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 65px 12%;
+}
+
+.bts-content h3 {
+  font-family: var(--font-display);
+  font-size: clamp(65px, 8vw, 95px);
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: 3px;
+}
+
+.bts-content h3 span {
+  color: #777176;
+}
+
+.bts-subtitle {
+  margin-top: 12px;
+  color: #777176;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.bts-content > p:not(.bts-subtitle) {
+  margin-top: 20px;
+  color: #625a59;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.bts-archive {
+  margin-top: 25px;
+  padding-top: 18px;
+  width: 100%;
+  border-top: 1px solid rgba(23, 19, 21, 0.2);
+  color: #777176;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 850px) {
+  .jungkook-bts {
+    grid-template-columns: 1fr;
+  }
+
+  .bts-image {
+    min-height: 350px;
+  }
+
+  .bts-content {
+    padding: 55px 8%;
+  }
+}
+
+@media (max-width: 550px) {
+  .bts-image {
+    min-height: 270px;
+  }
+
+  .bts-content {
+    padding: 45px 7%;
+  }
+}

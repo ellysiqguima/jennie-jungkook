@@ -1,0 +1,451 @@
+
+.jennie-section {
+  background: #eae4de;
+  color: #241719;
+  overflow: hidden;
+}
+
+/* HERO */
+
+.jennie-hero {
+  position: relative;
+  min-height: 780px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 10%;
+  overflow: hidden;
+  background: #32131d;
+  color: #f4e9e6;
+}
+
+.jennie-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.7;
+}
+
+.jennie-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(35, 12, 21, 0.96),
+      rgba(55, 17, 29, 0.68) 45%,
+      rgba(35, 12, 21, 0.1)
+    );
+}
+
+.jennie-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.jennie-hero-content > span,
+.jennie-eyebrow {
+  color: #a77a80;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.jennie-hero-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(85px, 13vw, 165px);
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -4px;
+  margin: 35px 0;
+}
+
+.jennie-hero-content h2 span {
+  color: #c58b91;
+}
+
+.jennie-hero-content > p {
+  color: #e2c7c7;
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-bottom: 35px;
+}
+
+.jennie-hero-content > a {
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #c58b91;
+  color: #f4e9e6;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.jennie-vertical-text {
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  writing-mode: vertical-rl;
+  color: #e0bfc2;
+  font-size: 9px;
+  letter-spacing: 4px;
+  z-index: 2;
+}
+
+/* BIOGRAPHY */
+
+.jennie-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12%;
+  padding: 130px 12%;
+  background: #eae4de;
+}
+
+.jennie-intro-heading h3 {
+  font-family: var(--font-display);
+  font-size: clamp(65px, 8vw, 105px);
+  font-weight: 400;
+  line-height: 0.9;
+  margin-top: 30px;
+}
+
+.jennie-intro-heading h3 span {
+  color: #762d40;
+  font-style: italic;
+}
+
+.jennie-bio {
+  align-self: center;
+}
+
+.jennie-bio p {
+  color: #777176;
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 22px;
+}
+
+.jennie-link {
+  display: inline-block;
+  color: #762d40;
+  font-size: 10px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #762d40;
+  padding-bottom: 9px;
+  margin-top: 10px;
+}
+
+/* HIGHLIGHTS */
+
+.jennie-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #5b3038;
+  border-bottom: 1px solid #5b3038;
+  padding: 45px 10%;
+  background: #541e2b;
+}
+
+.jennie-highlight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.jennie-highlight span {
+  font-family: var(--font-display);
+  font-size: 35px;
+  color: #d7aeb0;
+}
+
+.jennie-highlight p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #f1e4df;
+}
+
+/* DISCOGRAPHY */
+
+.jennie-music {
+  padding: 120px 8%;
+  background: #241719;
+  color: #f4e9e6;
+}
+
+.jennie-section-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.jennie-section-heading h3 {
+  font-family: var(--font-display);
+  font-size: clamp(45px, 6vw, 75px);
+  font-weight: 400;
+  margin: 20px 0 10px;
+}
+
+.jennie-section-heading > p {
+  color: #b7a5a3;
+  font-size: 12px;
+}
+
+.jennie-albums {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.jennie-album-cover {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #541e2b;
+}
+
+.jennie-album-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.jennie-album:hover .jennie-album-cover img {
+  transform: scale(1.05);
+}
+
+.jennie-album-cover > span {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 5px #241719;
+}
+
+.jennie-album-info {
+  padding: 20px 0;
+}
+
+.jennie-album-info > span {
+  color: #b7a5a3;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.jennie-album-info h4 {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 400;
+  margin-top: 9px;
+}
+
+/* VELVET5 */
+
+.jennie-velvet5 {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  background: #d7c2a3;
+  color: #241719;
+}
+
+.velvet5-image {
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.velvet5-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+}
+
+.velvet5-content {
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.velvet5-content h3 {
+  font-family: var(--font-display);
+  font-size: clamp(65px, 9vw, 110px);
+  font-weight: 400;
+  margin: 20px 0;
+}
+
+.velvet5-content h3 span {
+  color: #762d40;
+}
+
+.velvet5-content > p {
+  color: #66544d;
+  font-size: 13px;
+  line-height: 2;
+  max-width: 380px;
+}
+
+.velvet5-status {
+  margin-top: 35px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #762d40;
+}
+
+/* GALLERY */
+
+.jennie-gallery {
+  padding: 110px 8%;
+  background: #eae4de;
+  color: #241719;
+}
+
+.jennie-gallery .jennie-section-heading {
+  margin-bottom: 55px;
+}
+
+.jennie-photo-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.jennie-photo-grid img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.jennie-photo-grid img:hover {
+  transform: translateY(-8px);
+}
+
+/* MERCH */
+
+.jennie-merch-link {
+  text-align: center;
+  padding: 110px 20px;
+  background: #541e2b;
+  color: #f4e9e6;
+}
+
+.jennie-merch-link > span {
+  color: #d7aeb0;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.jennie-merch-link h3 {
+  font-family: var(--font-display);
+  font-size: clamp(35px, 6vw, 70px);
+  font-weight: 400;
+  margin: 25px 0;
+}
+
+.jennie-merch-link a {
+  display: inline-block;
+  color: #f4e9e6;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d7aeb0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .jennie-albums {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jennie-velvet5 {
+    grid-template-columns: 1fr;
+  }
+
+  .velvet5-image,
+  .velvet5-image img {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 800px) {
+  .jennie-hero {
+    min-height: 700px;
+    height: 90svh;
+    padding: 100px 7%;
+  }
+
+  .jennie-hero-content h2 {
+    font-size: clamp(75px, 15vw, 115px);
+  }
+
+  .jennie-vertical-text {
+    right: 3%;
+  }
+
+  .jennie-intro {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 90px 8%;
+  }
+
+  .jennie-highlights {
+    padding: 35px 5%;
+  }
+
+  .jennie-highlight {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .jennie-highlight p {
+    font-size: 8px;
+  }
+
+  .jennie-photo-grid {
+    gap: 12px;
+  }
+
+  .jennie-photo-grid img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 520px) {
+  .jennie-hero-content h2 {
+    font-size: 70px;
+  }
+
+  .jennie-albums {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .jennie-photo-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .jennie-photo-grid img {
+    height: 250px;
+  }
+
+  .jennie-photo-grid img:last-child {
+    grid-column: span 2;
+    height: 320px;
+  }
+
+  .jennie-music {
+    padding: 90px 7%;
+  }
+}
