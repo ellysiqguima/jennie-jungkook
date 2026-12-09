@@ -28,7 +28,7 @@ function Together() {
     <section className="together-section" id="together">
 
       <div className="together-heading">
-        <span className="section-eyebrow">JENNIE & JUNGKOOK</span>
+        <span className="section-eyebrow">FICTIONAL FAN-MADE STORYLINE</span>
 
         <h2>
           TWO WORLDS,

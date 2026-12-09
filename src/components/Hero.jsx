@@ -18,7 +18,7 @@ function Hero() {
       <div className="hero-content">
 
         <span className="hero-overline">
-          THE OFFICIAL ARTIST EXPERIENCE
+          UNOFFICIAL FAN-MADE PROJECT
         </span>
 
         <h1>
@@ -36,6 +36,12 @@ function Hero() {
         <p className="hero-description">
           Discover their music, their individual journeys
           and the story that brought two worlds together.
+        </p>
+
+        <p className="hero-project-note">
+          Created by fans for entertainment. Not affiliated with or endorsed
+          by Jennie, Jungkook, or their representatives. Shared-story scenes
+          and news on this site are fictional.
         </p>
 
         <div className="hero-buttons">

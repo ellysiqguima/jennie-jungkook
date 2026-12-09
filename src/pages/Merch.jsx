@@ -11,7 +11,7 @@ const products = [
     category: 'APPAREL',
     price: '€ 75.00',
     image: publicAsset('images/merch/jennie/ruby-hoodie.jpg'),
-    description: 'A signature hoodie inspired by Jennie’s Ruby era, with an exclusive embroidered detail.',
+    description: 'A fan-made hoodie concept inspired by Jennie’s Ruby era, with an imagined embroidered detail.',
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const products = [
     category: 'COLLECTIBLES',
     price: '€ 38.00',
     image: publicAsset('images/merch/jennie/ruby-photobook.jpg'),
-    description: 'An editorial photobook featuring exclusive photographs and behind-the-scenes moments.',
+    description: 'An editorial-style photobook concept with imagined visuals inspired by the Ruby era.',
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const products = [
     category: 'ACCESSORIES',
     price: '€ 42.00',
     image: publicAsset('images/merch/jennie/ruby-bag.jpg'),
-    description: 'A minimal ruby-red accessory with a special Jennie signature detail.',
+    description: 'A fan-made ruby-red accessory concept with a Jennie-inspired signature detail.',
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const products = [
     category: 'APPAREL',
     price: '€ 78.00',
     image: publicAsset('images/merch/jungkook/golden-hoodie.jpg'),
-    description: 'A relaxed black zip-up hoodie inspired by Jungkook’s Golden era.',
+    description: 'A fan-made black zip-up hoodie concept inspired by Jungkook’s Golden era.',
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const products = [
     category: 'COLLECTIBLES',
     price: '€ 38.00',
     image: publicAsset('images/merch/jungkook/golden-photobook.jpg'),
-    description: 'A special photo collection documenting the Golden chapter.',
+    description: 'An imagined editorial photobook concept inspired by Jungkook’s Golden era.',
   },
   {
     id: 6,
@@ -56,7 +56,7 @@ const products = [
     category: 'ACCESSORIES',
     price: '€ 35.00',
     image: publicAsset('images/merch/jungkook/silver-necklace.jpg'),
-    description: 'A subtle silver-tone necklace from the Jungkook artist collection.',
+    description: 'A fan-made silver-tone necklace concept inspired by Jungkook’s style.',
   },
   {
     id: 7,
@@ -65,7 +65,7 @@ const products = [
     category: 'APPAREL',
     price: '€ 82.00',
     image: publicAsset('images/merch/duo/jj-sweatshirt.jpg'),
-    description: 'A limited duo sweatshirt featuring the exclusive J&J signature.',
+    description: 'A fan-made duo sweatshirt concept featuring an imagined J&J design.',
   },
   {
     id: 8,
@@ -74,7 +74,7 @@ const products = [
     category: 'COLLECTIBLES',
     price: '€ 45.00',
     image: publicAsset('images/merch/duo/our-story-photobook.jpg'),
-    description: 'A special editorial book celebrating the story and shared moments of Jennie and Jungkook.',
+    description: 'A fan-made editorial book concept celebrating imagined shared moments.',
   },
   {
     id: 9,
@@ -83,7 +83,7 @@ const products = [
     category: 'ACCESSORIES',
     price: '€ 22.00',
     image: publicAsset('images/merch/duo/jj-keyrings.jpg'),
-    description: 'A matching set of two collectible keyrings from the duo collection.',
+    description: 'A fan-made concept for a matching pair of J&J collectible keyrings.',
   },
 ];
 
@@ -107,7 +107,7 @@ function Merch() {
     <section className="merch-section" id="merch">
 
       <div className="merch-hero">
-        <span className="merch-eyebrow">THE OFFICIAL STORE — EST. 2026</span>
+        <span className="merch-eyebrow">FAN-MADE MERCH CONCEPTS — NOT FOR SALE</span>
 
         <h2>
           THE ART OF
@@ -116,8 +116,8 @@ function Merch() {
         </h2>
 
         <p>
-          Exclusive pieces, special editions and keepsakes
-          inspired by two artists and their worlds.
+          Imagined designs and keepsakes for a fan project.
+          These are not official products or for sale; displayed prices are fictional.
         </p>
 
         <a href="#merch-products" className="merch-hero-button">
@@ -135,7 +135,7 @@ function Merch() {
 
         <p>
           Three collections. Three identities.
-          Find a piece from your favorite era.
+          Explore fan-made concepts inspired by your favorite eras.
         </p>
       </div>
 
@@ -201,8 +201,8 @@ function Merch() {
             ONE COLLECTION.
           </h3>
           <p>
-            A special collection created around the details,
-            symbols and colors that represent Jennie and Jungkook.
+            A fan-made concept inspired by the colors and styles
+            associated with Jennie and Jungkook. Not official merchandise.
           </p>
           <button onClick={() => setActiveFilter('DUO')}>
             EXPLORE THE DUO COLLECTION →
@@ -211,8 +211,8 @@ function Merch() {
       </div>
 
       <div className="merch-note">
-        <span>J&J OFFICIAL COLLECTION</span>
-        <p>THOUGHTFULLY CREATED. MADE TO BE KEPT.</p>
+        <span>J&J FAN-MADE COLLECTION CONCEPT</span>
+        <p>CONCEPT ONLY — NOT AN OFFICIAL PRODUCT OR FOR SALE.</p>
       </div>
 
       {selectedProduct && (
@@ -251,7 +251,7 @@ function Merch() {
               <strong>{selectedProduct.price}</strong>
 
               <span className="merch-coming-soon">
-                COLLECTION PREVIEW — COMING SOON
+                FAN-MADE CONCEPT — NOT FOR SALE
               </span>
 
               <button onClick={() => setSelectedProduct(null)}>

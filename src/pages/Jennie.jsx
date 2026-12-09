@@ -207,7 +207,7 @@ function Jennie() {
           </p>
 
           <span className="velvet5-status">
-            OFFICIAL GROUP ARCHIVE — 2016 / 2022
+            GROUP ARCHIVE — 2016 / 2022
           </span>
         </div>
 
@@ -254,7 +254,7 @@ function Jennie() {
       {/* MERCH */}
 
       <div className="jennie-merch-link">
-        <span>THE OFFICIAL COLLECTION</span>
+        <span>FAN-MADE COLLECTION CONCEPT</span>
 
         <h3>JENNIE — RUBY EDITION</h3>
 

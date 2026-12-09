@@ -138,7 +138,7 @@ function Jungkook() {
           </p>
 
           <span className="bts-archive">
-            OFFICIAL GROUP ARCHIVE — BTS
+            GROUP ARCHIVE — BTS
           </span>
         </div>
 
@@ -199,7 +199,7 @@ function Jungkook() {
       </div>
 
       <div className="jungkook-merch-link">
-        <span>THE OFFICIAL COLLECTION</span>
+        <span>FAN-MADE COLLECTION CONCEPT</span>
         <h3>JUNGKOOK — MERCH EDITION</h3>
         <a href="#merch">EXPLORE THE COLLECTION →</a>
       </div>

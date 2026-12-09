@@ -6,58 +6,58 @@ import { publicAsset } from '../utils/publicAsset';
 const articles = [
   {
     id: 1,
-    category: 'SPOTTED TOGETHER',
-    date: 'EXCLUSIVE — J&J NEWS',
-    title: 'Jennie and Jungkook spark conversation after being spotted together.',
+    category: 'FICTIONAL FAN STORY',
+    date: 'FAN-MADE CONCEPT',
+    title: 'An imagined story about Jennie and Jungkook meeting privately.',
     image: publicAsset('images/news/paparazzi.jpg'),
-    imageAlt: 'Jennie and Jungkook photographed together by paparazzi',
+    imageAlt: 'Fan-made editorial image of Jennie and Jungkook',
     featured: true,
     paragraphs: [
-      'Jennie and Jungkook are once again at the center of online conversations after being photographed together during a quiet outing.',
-      'The candid pictures quickly circulated across social media, with fans discussing their coordinated looks and the relaxed atmosphere of the moment.',
-      'Despite their busy schedules and international projects, the two continue to find time away from the spotlight.',
+      'This fictional fan-made story imagines Jennie and Jungkook sharing a quiet moment away from the spotlight.',
+      'The scene and its details are creative storytelling, not a report of a real event.',
+      'This independent fan project is not affiliated with or endorsed by either artist or their representatives.',
     ],
   },
   {
     id: 2,
-    category: 'FASHION & CAMPAIGNS',
-    date: 'GLOBAL CAMPAIGN',
-    title: 'Jennie and Jungkook join forces for a Calvin Klein campaign.',
+    category: 'FICTIONAL CAMPAIGN CONCEPT',
+    date: 'FAN-MADE CONCEPT',
+    title: 'A fan-made fashion campaign concept starring Jennie and Jungkook.',
     image: publicAsset('images/news/calvin-klein.jpg'),
-    imageAlt: 'Jennie and Jungkook in a Calvin Klein fashion campaign',
+    imageAlt: 'Fan-made concept imagining Jennie and Jungkook in a fashion campaign',
     featured: false,
     paragraphs: [
-      'Two global icons, one campaign. Jennie and Jungkook come together for a special Calvin Klein collaboration, bringing their individual styles into one visual story.',
-      'The campaign combines minimalist styling, denim silhouettes and a confident aesthetic, highlighting the chemistry between the two artists.',
-      'The photographs quickly became a talking point among fashion fans, with the duo appearing in both individual portraits and joint campaign images.',
+      'This fictional concept imagines Jennie and Jungkook in a minimalist fashion campaign.',
+      'The styling and story are fan-created and do not represent a real brand collaboration.',
+      'This is an unofficial creative tribute, not an endorsement by the artists or brand.',
     ],
   },
   {
     id: 3,
-    category: 'MUSIC & TOUR',
-    date: 'TOUR CONCLUSION',
-    title: 'The Ruby Experience concludes, leaving a lasting impression on K-pop.',
+    category: 'FAN-MADE TRIBUTE',
+    date: 'EDITORIAL CONCEPT',
+    title: 'A fan-made tribute to Jennie’s Ruby era.',
     image: publicAsset('images/news/ruby-experience.jpg'),
     imageAlt: 'Jennie performing on stage during The Ruby Experience',
     featured: false,
     paragraphs: [
-      'The Ruby Experience has officially come to an end. After a run of unforgettable performances, Jennie closes an important chapter in her solo career.',
-      'The tour continues to be celebrated by fans and music commentators as one of the standout solo K-pop touring experiences, praised for its visual direction, live performances and artistic identity.',
-      'From the opening moments to the final night, The Ruby Experience transformed the Ruby era into a full live experience — one that fans will remember for years to come.',
+      'This fan-made editorial celebrates the visual style and musical identity of Jennie’s Ruby era.',
+      'It is an appreciation piece, not an official announcement or news report.',
+      'The images and text are presented as part of an independent fan project.',
     ],
   },
   {
     id: 4,
-    category: 'MUSIC & TOUR',
-    date: 'WORLD TOUR',
-    title: 'Jungkook takes his solo music to stages around the world.',
+    category: 'FICTIONAL FAN STORY',
+    date: 'FAN-MADE CONCEPT',
+    title: 'An imagined feature about Jungkook performing around the world.',
     image: publicAsset('images/news/jungkook-tour.jpg'),
-    imageAlt: 'Jungkook performing during his solo world tour',
+    imageAlt: 'Fan-made editorial image of Jungkook performing',
     featured: false,
     paragraphs: [
-      'Jungkook continues to expand his solo career with a tour dedicated to his music, performances and evolving artistic identity.',
-      'With powerful live vocals, carefully produced stages and a setlist celebrating different moments of his career, the tour has become a major highlight for his fans around the world.',
-      'Each stop brings a new connection with the audience, reinforcing his presence as a global solo performer.',
+      'This fictional fan-made feature imagines Jungkook bringing his solo music to stages around the world.',
+      'The tour details and scenes are creative storytelling, not confirmed events.',
+      'This independent concept is not affiliated with or endorsed by Jungkook or his representatives.',
     ],
   },
 ];
@@ -69,7 +69,7 @@ function News() {
     <section className="news-section" id="news">
 
       <div className="news-heading">
-        <span className="news-eyebrow">THE LATEST — J&J EDITION</span>
+        <span className="news-eyebrow">FAN-MADE STORIES — FICTIONAL</span>
 
         <h2>
           IN THE
@@ -78,13 +78,13 @@ function News() {
         </h2>
 
         <p>
-          The latest stories, appearances, campaigns
-          and milestones from Jennie and Jungkook.
+          Imagined stories and creative concepts by fans.
+          These are not real news or confirmed events.
         </p>
       </div>
 
       <div className="news-topline">
-        <span>NEWS & EDITORIAL</span>
+        <span>FAN FICTION & EDITORIAL</span>
         <span>JENNIE / JUNGKOOK / TOGETHER</span>
       </div>
 
@@ -92,14 +92,14 @@ function News() {
         <button
           className="news-featured-image"
           onClick={() => setSelectedArticle(articles[0])}
-          aria-label="Read the story about Jennie and Jungkook being spotted together"
+          aria-label="Read the fictional fan story about Jennie and Jungkook"
         >
           <img
             src={articles[0].image}
             alt={articles[0].imageAlt}
             loading="lazy"
           />
-          <span>EXCLUSIVE STORY ↗</span>
+          <span>FICTIONAL FAN STORY ↗</span>
         </button>
 
         <div className="news-featured-content">
@@ -161,7 +161,7 @@ function News() {
       </div>
 
       <div className="news-bottom">
-        <span>J&J — THE OFFICIAL ARCHIVE</span>
+        <span>J&J — FAN-MADE STORY ARCHIVE</span>
         <p>EVERY MOMENT BECOMES A STORY.</p>
       </div>
 
@@ -205,7 +205,7 @@ function News() {
               ))}
 
               <span className="news-signature">
-                J&J — THE OFFICIAL ARCHIVE
+                J&J — FAN-MADE STORY ARCHIVE
               </span>
             </div>
           </article>
